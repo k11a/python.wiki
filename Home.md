@@ -1,9 +1,10 @@
-## Snake game - python/games/arcade_games/snake.py
+## Snake game
+python/games/arcade_games/snake.py
 
 ### Hot key
-0 - 9 - speed
 
-space - restart
+* 0 - 9 - speed
+* space - restart
 
 esc   - exit
 
