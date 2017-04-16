@@ -7,7 +7,7 @@ python/games/arcade_games/snake.py
 * esc   - exit
 
 ### Setup
-Variable in start of file
+Variable at the beginning of the file
 * WIDTH, HEIGHT - size screen in pixel, multiple SEG_SIZE
 * SEG_SIZE - size segment in pixel
 * PERCENT_SNAKE_OF_SCREEN_FOR_WIN - how long need be snake for win
