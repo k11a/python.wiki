@@ -3,10 +3,9 @@ python/games/arcade_games/snake.py
 
 ### Hot key
 
-* 0 - 9 - speed
-* space - restart
-
-esc   - exit
+- 0 - 9 - speed
+- space - restart
+- esc   - exit
 
 ### Setup
 *WIDTH,HEIGHT - size screen in pixel
