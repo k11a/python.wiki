@@ -13,4 +13,4 @@ Variable at the beginning of the file
 * PERCENT_SNAKE_OF_SCREEN_FOR_WIN - how long need be snake for win
 * ADD_SNAKE_PER_APPLE - add segments count if eat apple
 * SPEED - default speed (from 0 to 9)
-* BUFFER_VECTOR_SIZE - buffer count press key
+* BUFFER_VECTOR_SIZE - size if press key buffer
